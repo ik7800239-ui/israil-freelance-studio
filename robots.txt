@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://israil-freelance.vercel.app/sitemap.xml
